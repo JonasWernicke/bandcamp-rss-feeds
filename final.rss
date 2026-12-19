@@ -4,20 +4,13 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-18 17:02:36.525340</lastBuildDate>
+<lastBuildDate>2026-12-19 16:10:10.865289</lastBuildDate>
 <item>
 <title>Release update for **jeffg__g**</title>
-<guid>release-2026-12-18_16:59:58.531527-jeffg__g</guid>
+<guid>release-2026-12-19_16:07:19.020436-jeffg__g</guid>
 <link>N/A</link>
-<description>https://jonnynash.bandcamp.com/track/on-my-way https://windows96.bandcamp.com/album/a-m https://vai5000.bandcamp.com/album/gloss-2</description>
-<pubDate>2026-12-18 16:59:58.531527</pubDate>
-</item>
-<item>
-<title>Release update for **bsg__**</title>
-<guid>release-2026-12-18_17:02:35.209305-bsg__</guid>
-<link>N/A</link>
-<description>https://windows96.bandcamp.com/album/a-m https://vai5000.bandcamp.com/album/gloss-2</description>
-<pubDate>2026-12-18 17:02:35.209305</pubDate>
+<description>https://pacificcoliseum.bandcamp.com/album/silenzio-vol-2</description>
+<pubDate>2026-12-19 16:07:19.020436</pubDate>
 </item>
 
 </channel>
